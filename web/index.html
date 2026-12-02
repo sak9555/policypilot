@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PolicyPilot</title>
+<style>
+:root{--bg:#f1f3f8;--card:#fff;--tx:#151b2b;--mu:#66708a;--ac:#5b4ae0;--bd:#dde1ee;--rd:#e5484d;--gr:#0f9d6a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e111b;--card:#171c2b;--tx:#e9ecf6;--mu:#8f98b3;--bd:#2a3150;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,sans-serif;padding:16px}
+.w{max-width:820px;margin:auto}h1{font-size:22px;margin:0}.sub{color:var(--mu);font-size:12px;margin:2px 0 14px}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:12px}
+.q{display:flex;gap:8px}input{flex:1;padding:11px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:14px}
+button{padding:11px 18px;border:0;border-radius:10px;background:var(--ac);color:#fff;font-weight:600;cursor:pointer}button:disabled{opacity:.55}
+.ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.ex button{padding:5px 10px;font-size:12px;font-weight:500;background:var(--bg);color:var(--tx);border:1px solid var(--bd)}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;color:#fff;font-size:11px;font-weight:700}.a{margin:8px 0;white-space:pre-wrap}
+.src{background:var(--bg);border-left:3px solid var(--ac);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:12px}.m{color:var(--mu);font-size:12px}.bad{color:var(--rd)}
+</style></head><body><div class="w">
+<h1>🧭 PolicyPilot</h1><div class="sub">Ask about loan and banking policy. Answers come only from the loaded documents, with citations. If the documents don't say, it refuses.</div>
+<div class="c"><div class="q"><input id="q" placeholder="e.g. Do I pay anything to close a floating-rate loan early?"><button id="go">Ask</button></div>
+<div class="ex"><button data-q="What share of my take-home pay can go to EMIs?">EMI limit</button><button data-q="How do I know a person collecting dues is genuinely from the bank?">Recovery agents</button>
+<button data-q="Can I cancel a digital loan right after taking it?">Cooling-off</button><button data-q="What is the capital of Australia?">Off-topic</button><button data-q="Should I invest in bitcoin right now?">Advice</button></div></div>
+<div id="out"></div></div>
+<script>
+const API="http://127.0.0.1:8000";const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll(".ex button").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.q;ask()});
+$("go").onclick=ask;$("q").onkeydown=e=>{if(e.key==="Enter")ask()};
+async function ask(){const q=$("q").value.trim();if(q.length<3)return;$("go").disabled=true;$("out").innerHTML='<div class="c m">Searching the documents…</div>';
+try{const r=await fetch(API+"/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+if(!r.ok)throw new Error("API "+r.status+": "+(await r.text()).slice(0,150));show(await r.json())}
+catch(e){$("out").innerHTML='<div class="c bad"><b>Could not reach the API.</b><div class="m">'+esc(e.message)+'</div></div>'}
+$("go").disabled=false}
+function show(d){const ok=d.status.startsWith("ANSWERED");
+$("out").innerHTML=`<div class="c"><span class="pill" style="background:${ok?"#0f9d6a":"#8a6d00"}">${ok?"ANSWERED FROM DOCUMENTS":"REFUSED - NO EVIDENCE"}</span>${d.mode?` <span class="m">(${d.mode} answer · evidence ${d.evidence})</span>`:""}
+<div class="a">${esc(d.answer)}</div>${(d.unsupported_sentences||[]).length?'<div class="bad m">Warning: some sentences are not fully supported by the sources.</div>':""}
+${d.citations.map(c=>`<div class="src"><b>[${c.n}] ${esc(c.source)} › ${esc(c.section)}</b><br>${esc(c.text)}</div>`).join("")}
+<div class="m" style="margin-top:10px">${esc(d.disclaimer)}</div></div>`}
+</script></body></html>

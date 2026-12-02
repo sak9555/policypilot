@@ -1,0 +1,47 @@
+{
+  "chunks": 36,
+  "questions": {
+    "in_scope": 32,
+    "out_of_scope": 12,
+    "dev": 22,
+    "test": 22
+  },
+  "skipped_questions_gold_not_in_corpus": [],
+  "retrieval_all_in_scope_questions": {
+    "bm25": {
+      "n": 32,
+      "hit@1": 0.781,
+      "hit@3": 0.938,
+      "hit@5": 0.938,
+      "MRR": 0.861
+    },
+    "tfidf": {
+      "n": 32,
+      "hit@1": 0.781,
+      "hit@3": 0.938,
+      "hit@5": 0.938,
+      "MRR": 0.861
+    },
+    "hybrid": {
+      "n": 32,
+      "hit@1": 0.781,
+      "hit@3": 0.938,
+      "hit@5": 0.938,
+      "MRR": 0.861
+    }
+  },
+  "threshold_chosen_on_dev": 0.42,
+  "answer_behaviour_on_test": {
+    "in_scope_answered": "12/16",
+    "answered_with_gold_cited": "12/16",
+    "out_of_scope_refused": "6/6",
+    "wrongly_answered_out_of_scope": [],
+    "in_scope_but_refused": [
+      "I lost my job, can the bank give me a moratorium?",
+      "Who can I escalate to if the branch does not resolve my problem?",
+      "Can I cancel a digital loan right after taking it?",
+      "What should I do if I lose my debit card?"
+    ],
+    "answered_but_gold_missing": []
+  }
+}
