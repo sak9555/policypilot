@@ -1,0 +1,202 @@
+[
+ {
+  "q": "How often do the credit bureaus receive my repayment details?",
+  "gold": "bureau#How we report"
+ },
+ {
+  "q": "Within how many days will a wrong default entry be fixed once I complain?",
+  "gold": "bureau#Disputing an entry"
+ },
+ {
+  "q": "Which things influence my credit score the most?",
+  "gold": "bureau#Credit score factors"
+ },
+ {
+  "q": "If I am a day late on my EMI, is the extra charge applied to the whole loan or just what is overdue?",
+  "gold": "charges#Penal charges"
+ },
+ {
+  "q": "What do I pay when my auto-debit fails?",
+  "gold": "charges#EMI bounce charges"
+ },
+ {
+  "q": "Is there any leeway after the due date before I am penalised?",
+  "gold": "charges#Grace period"
+ },
+ {
+  "q": "At what hours can a collection agent phone me?",
+  "gold": "collections#Contact hours and conduct"
+ },
+ {
+  "q": "How can I be sure the person visiting for recovery really works for the bank?",
+  "gold": "collections#Recovery agent identification"
+ },
+ {
+  "q": "I lost my job; can my instalments be paused for a while?",
+  "gold": "collections#Hardship and restructuring"
+ },
+ {
+  "q": "How many days do I get interest-free on my card if I clear the whole bill?",
+  "gold": "creditcard#Billing cycle"
+ },
+ {
+  "q": "What happens to my card balance if I only pay the smallest amount?",
+  "gold": "creditcard#Minimum due and interest"
+ },
+ {
+  "q": "I do not recognise a purchase on my card statement; how long do I have to raise it?",
+  "gold": "creditcard#Disputed transactions"
+ },
+ {
+  "q": "Can I back out of a loan right after getting the money?",
+  "gold": "digital#Disbursement and cooling-off"
+ },
+ {
+  "q": "Is a lending app allowed to read my photo gallery?",
+  "gold": "digital#App permissions"
+ },
+ {
+  "q": "Where is my personal data kept, and can I ask for it to be erased?",
+  "gold": "digital#Data consent and retention"
+ },
+ {
+  "q": "What is the youngest and oldest age at which I can apply, considering maturity?",
+  "gold": "eligibility#Basic eligibility"
+ },
+ {
+  "q": "How much of my salary can go towards EMIs in total?",
+  "gold": "eligibility#Repayment capacity"
+ },
+ {
+  "q": "Which papers must a salaried person submit with the application?",
+  "gold": "eligibility#Documents required"
+ },
+ {
+  "q": "I spotted a transaction I never made yesterday; what is my liability if I tell the bank now?",
+  "gold": "fraud#Reporting unauthorised transactions"
+ },
+ {
+  "q": "Will the bank ever ask for my CVV over the phone?",
+  "gold": "fraud#Safe practices"
+ },
+ {
+  "q": "My wallet with my card was stolen; how quickly can it be blocked and replaced?",
+  "gold": "fraud#Blocking cards and accounts"
+ },
+ {
+  "q": "Through which channels can I lodge a complaint, and what do I get as proof?",
+  "gold": "grievance#Filing a complaint"
+ },
+ {
+  "q": "If the branch does not solve my problem, who do I go to next and by when?",
+  "gold": "grievance#Escalation levels"
+ },
+ {
+  "q": "What does the bank owe me if it takes too long to correct my bureau record?",
+  "gold": "grievance#Compensation for delay"
+ },
+ {
+  "q": "Does my interest rate change over time on a floating loan, and can the bank widen the spread?",
+  "gold": "interest#Interest rate types"
+ },
+ {
+  "q": "Where can I see the total cost of the loan including every fee before I sign?",
+  "gold": "interest#APR disclosure"
+ },
+ {
+  "q": "How much processing fee is taken at the start, and do I get it back if the loan is turned down?",
+  "gold": "interest#Processing and other fees"
+ },
+ {
+  "q": "Which documents prove my address?",
+  "gold": "kyc#Identity and address proof"
+ },
+ {
+  "q": "Can I complete verification from home and at what times is it offered?",
+  "gold": "kyc#Video KYC"
+ },
+ {
+  "q": "How often must a medium-risk customer renew KYC?",
+  "gold": "kyc#Periodic KYC update"
+ },
+ {
+  "q": "Will I be charged anything for closing my floating-rate loan early?",
+  "gold": "prepayment#Floating rate prepayment"
+ },
+ {
+  "q": "What is the minimum I can part-pay on a fixed-rate loan?",
+  "gold": "prepayment#Fixed rate prepayment"
+ },
+ {
+  "q": "After I close the loan, how long until I get my No Dues Certificate?",
+  "gold": "prepayment#Foreclosure process"
+ },
+ {
+  "q": "How much can I borrow against my gold?",
+  "gold": "secured#Loan to value ratios"
+ },
+ {
+  "q": "How soon are my original papers returned and the lien removed after the last payment on a secured loan?",
+  "gold": "secured#Collateral release"
+ },
+ {
+  "q": "What is the fee for requesting a duplicate interest certificate?",
+  "gold": ""
+ },
+ {
+  "q": "Can I change my EMI due date?",
+  "gold": ""
+ },
+ {
+  "q": "What is the annual fee of the credit card?",
+  "gold": ""
+ },
+ {
+  "q": "Does the bank offer a top-up loan on an existing loan?",
+  "gold": ""
+ },
+ {
+  "q": "Can a non-resident Indian apply for a loan?",
+  "gold": ""
+ },
+ {
+  "q": "Can I convert my fixed-rate loan to a floating rate?",
+  "gold": ""
+ },
+ {
+  "q": "Can I transfer my loan balance to another bank?",
+  "gold": ""
+ },
+ {
+  "q": "How do I earn reward points on credit card spends?",
+  "gold": ""
+ },
+ {
+  "q": "What are the branch working hours on Saturdays?",
+  "gold": ""
+ },
+ {
+  "q": "How do I register for net banking?",
+  "gold": ""
+ },
+ {
+  "q": "Who is the prime minister of India?",
+  "gold": ""
+ },
+ {
+  "q": "How do I bake sourdough bread?",
+  "gold": ""
+ },
+ {
+  "q": "What is the capital of Australia?",
+  "gold": ""
+ },
+ {
+  "q": "Explain how photosynthesis works.",
+  "gold": ""
+ },
+ {
+  "q": "How many players are in a football team?",
+  "gold": ""
+ }
+]

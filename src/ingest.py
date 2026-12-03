@@ -53,3 +53,16 @@ def load_chunks(folder="data/docs"):
     if not chunks:
         raise SystemExit(f"No documents in {folder}. Run: python -m src.make_sample_corpus   or add your own .md/.txt/.pdf files.")
     return chunks
+
+
+def chunks_from_text(name, text):
+    """Chunks for one uploaded document: '## ' sections if present, else ~110-word windows."""
+    src = re.sub(r"[^A-Za-z0-9_-]+", "_", os.path.splitext(os.path.basename(name))[0])[:40] or "upload"
+    title = (re.search(r"^# (.+)$", text, re.M) or [None, src])[1]
+    parts = re.split(r"^## ", text, flags=re.M)
+    out = []
+    for p in parts[1:]:
+        head, _, body = p.partition("\n")
+        if body.strip():
+            out.append({"id": f"{src}#{head.strip()}", "source": src, "title": title, "section": head.strip(), "text": " ".join(body.split())})
+    return out or _windows(src, title, text, page=None)

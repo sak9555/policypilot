@@ -1,0 +1,110 @@
+{
+  "questions": {
+    "answerable": 36,
+    "not_in_documents": 14
+  },
+  "retrieval": {
+    "bm25": {
+      "hit@1": 0.944,
+      "hit@3": 0.972,
+      "MRR": 0.961
+    },
+    "tfidf": {
+      "hit@1": 0.917,
+      "hit@3": 0.972,
+      "MRR": 0.948
+    },
+    "hybrid": {
+      "hit@1": 0.944,
+      "hit@3": 0.972,
+      "MRR": 0.961
+    }
+  },
+  "versions": {
+    "v1_threshold_as_shipped": {
+      "answerable_answered": "34/36",
+      "answerable_answered_95ci": [
+        0.82,
+        0.98
+      ],
+      "answered_with_correct_citation": "34/36",
+      "answered_with_correct_citation_95ci": [
+        0.82,
+        0.98
+      ],
+      "not_in_documents_refused": "9/14",
+      "not_in_documents_refused_95ci": [
+        0.39,
+        0.84
+      ],
+      "over_refused": [
+        "How will I be told in advance who is coming to my house to collect dues?",
+        "How long a pause on instalments can I request after losing my income?"
+      ],
+      "wrongly_answered": [
+        "Does the bank charge a fee for issuing a loan statement?",
+        "Can a co-applicant be removed after the loan is sanctioned?",
+        "Is there a discount on interest for women borrowers?",
+        "Is travel insurance included with the credit card?",
+        "What are the loan interest rates for senior citizens?"
+      ],
+      "answered_but_wrong_citation": []
+    },
+    "v1_threshold_retuned_on_all_dev": {
+      "answerable_answered": "32/36",
+      "answerable_answered_95ci": [
+        0.75,
+        0.96
+      ],
+      "answered_with_correct_citation": "32/36",
+      "answered_with_correct_citation_95ci": [
+        0.75,
+        0.96
+      ],
+      "not_in_documents_refused": "11/14",
+      "not_in_documents_refused_95ci": [
+        0.52,
+        0.92
+      ],
+      "over_refused": [
+        "What percentage per month is the penalty on an overdue EMI?",
+        "How will I be told in advance who is coming to my house to collect dues?",
+        "How long a pause on instalments can I request after losing my income?",
+        "How long does the bank take to lift its lien on my collateral once the last instalment is paid?"
+      ],
+      "wrongly_answered": [
+        "Does the bank charge a fee for issuing a loan statement?",
+        "Can a co-applicant be removed after the loan is sanctioned?",
+        "What are the loan interest rates for senior citizens?"
+      ],
+      "answered_but_wrong_citation": []
+    },
+    "v2_learned_gate": {
+      "answerable_answered": "35/36",
+      "answerable_answered_95ci": [
+        0.86,
+        1.0
+      ],
+      "answered_with_correct_citation": "35/36",
+      "answered_with_correct_citation_95ci": [
+        0.86,
+        1.0
+      ],
+      "not_in_documents_refused": "10/14",
+      "not_in_documents_refused_95ci": [
+        0.45,
+        0.88
+      ],
+      "over_refused": [
+        "How will I be told in advance who is coming to my house to collect dues?"
+      ],
+      "wrongly_answered": [
+        "Does the bank charge a fee for issuing a loan statement?",
+        "Can a co-applicant be removed after the loan is sanctioned?",
+        "Is travel insurance included with the credit card?",
+        "What are the loan interest rates for senior citizens?"
+      ],
+      "answered_but_wrong_citation": []
+    }
+  }
+}

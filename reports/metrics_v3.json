@@ -1,0 +1,200 @@
+{
+  "questions": {
+    "answerable": 35,
+    "absent_but_banking_related": 10,
+    "off_topic": 5
+  },
+  "retrieval": {
+    "bm25": {
+      "hit@1": 0.8,
+      "hit@3": 0.971,
+      "MRR": 0.883
+    },
+    "tfidf": {
+      "hit@1": 0.771,
+      "hit@3": 0.971,
+      "MRR": 0.869
+    },
+    "lsa": {
+      "hit@1": 0.771,
+      "hit@3": 0.971,
+      "MRR": 0.879
+    },
+    "hybrid": {
+      "hit@1": 0.8,
+      "hit@3": 0.971,
+      "MRR": 0.883
+    },
+    "hybrid3": {
+      "hit@1": 0.829,
+      "hit@3": 0.971,
+      "MRR": 0.898
+    }
+  },
+  "variants": {
+    "v1: single threshold 0.42 (as shipped)": {
+      "answerable_answered_with_correct_citation": "25/35",
+      "banking_related_absent_refused": "3/10",
+      "off_topic_refused": "5/5",
+      "total_correct": "33/50",
+      "total_correct_95ci": [
+        0.52,
+        0.78
+      ],
+      "over_refused": [
+        "I lost my job; can my instalments be paused for a while?",
+        "Where is my personal data kept, and can I ask for it to be erased?",
+        "What is the youngest and oldest age at which I can apply, considering maturity?",
+        "How much of my salary can go towards EMIs in total?",
+        "Which papers must a salaried person submit with the application?",
+        "If the branch does not solve my problem, who do I go to next and by when?",
+        "How much processing fee is taken at the start, and do I get it back if the loan is turned down?",
+        "Can I complete verification from home and at what times is it offered?",
+        "After I close the loan, how long until I get my No Dues Certificate?"
+      ],
+      "answered_but_absent": [
+        "What is the fee for requesting a duplicate interest certificate?",
+        "Can I change my EMI due date?",
+        "What is the annual fee of the credit card?",
+        "Can a non-resident Indian apply for a loan?",
+        "Can I convert my fixed-rate loan to a floating rate?",
+        "How do I earn reward points on credit card spends?",
+        "What are the branch working hours on Saturdays?"
+      ],
+      "answered_with_wrong_citation": [
+        "I do not recognise a purchase on my card statement; how long do I have to raise it?"
+      ]
+    },
+    "v1: threshold re-tuned on 144 dev questions": {
+      "answerable_answered_with_correct_citation": "23/35",
+      "banking_related_absent_refused": "8/10",
+      "off_topic_refused": "5/5",
+      "total_correct": "36/50",
+      "total_correct_95ci": [
+        0.58,
+        0.83
+      ],
+      "over_refused": [
+        "I lost my job; can my instalments be paused for a while?",
+        "What happens to my card balance if I only pay the smallest amount?",
+        "I do not recognise a purchase on my card statement; how long do I have to raise it?",
+        "Can I back out of a loan right after getting the money?",
+        "Where is my personal data kept, and can I ask for it to be erased?",
+        "What is the youngest and oldest age at which I can apply, considering maturity?",
+        "How much of my salary can go towards EMIs in total?",
+        "Which papers must a salaried person submit with the application?",
+        "If the branch does not solve my problem, who do I go to next and by when?",
+        "How much processing fee is taken at the start, and do I get it back if the loan is turned down?",
+        "Can I complete verification from home and at what times is it offered?",
+        "After I close the loan, how long until I get my No Dues Certificate?"
+      ],
+      "answered_but_absent": [
+        "Can I convert my fixed-rate loan to a floating rate?",
+        "What are the branch working hours on Saturdays?"
+      ],
+      "answered_with_wrong_citation": []
+    },
+    "v2: learned gate (as shipped, 7 signals, 94 dev questions)": {
+      "answerable_answered_with_correct_citation": "27/35",
+      "banking_related_absent_refused": "5/10",
+      "off_topic_refused": "5/5",
+      "total_correct": "37/50",
+      "total_correct_95ci": [
+        0.6,
+        0.84
+      ],
+      "over_refused": [
+        "Which things influence my credit score the most?",
+        "Is there any leeway after the due date before I am penalised?",
+        "I lost my job; can my instalments be paused for a while?",
+        "I do not recognise a purchase on my card statement; how long do I have to raise it?",
+        "Where is my personal data kept, and can I ask for it to be erased?",
+        "What is the youngest and oldest age at which I can apply, considering maturity?",
+        "Can I complete verification from home and at what times is it offered?"
+      ],
+      "answered_but_absent": [
+        "What is the fee for requesting a duplicate interest certificate?",
+        "Can I change my EMI due date?",
+        "What is the annual fee of the credit card?",
+        "Can I convert my fixed-rate loan to a floating rate?",
+        "What are the branch working hours on Saturdays?"
+      ],
+      "answered_with_wrong_citation": [
+        "Which papers must a salaried person submit with the application?"
+      ]
+    },
+    "v2 signals retrained on 144 dev questions": {
+      "answerable_answered_with_correct_citation": "20/35",
+      "banking_related_absent_refused": "9/10",
+      "off_topic_refused": "5/5",
+      "total_correct": "34/50",
+      "total_correct_95ci": [
+        0.54,
+        0.79
+      ],
+      "over_refused": [
+        "Which things influence my credit score the most?",
+        "Is there any leeway after the due date before I am penalised?",
+        "I lost my job; can my instalments be paused for a while?",
+        "What happens to my card balance if I only pay the smallest amount?",
+        "I do not recognise a purchase on my card statement; how long do I have to raise it?",
+        "Can I back out of a loan right after getting the money?",
+        "Where is my personal data kept, and can I ask for it to be erased?",
+        "What is the youngest and oldest age at which I can apply, considering maturity?",
+        "How much of my salary can go towards EMIs in total?",
+        "Which papers must a salaried person submit with the application?",
+        "If the branch does not solve my problem, who do I go to next and by when?",
+        "How much processing fee is taken at the start, and do I get it back if the loan is turned down?",
+        "Which documents prove my address?",
+        "Can I complete verification from home and at what times is it offered?",
+        "After I close the loan, how long until I get my No Dues Certificate?"
+      ],
+      "answered_but_absent": [
+        "Can I convert my fixed-rate loan to a floating rate?"
+      ],
+      "answered_with_wrong_citation": []
+    },
+    "v3: learned gate (9 signals, 144 dev questions)": {
+      "answerable_answered_with_correct_citation": "22/35",
+      "banking_related_absent_refused": "8/10",
+      "off_topic_refused": "5/5",
+      "total_correct": "35/50",
+      "total_correct_95ci": [
+        0.56,
+        0.81
+      ],
+      "over_refused": [
+        "Which things influence my credit score the most?",
+        "Is there any leeway after the due date before I am penalised?",
+        "I lost my job; can my instalments be paused for a while?",
+        "What happens to my card balance if I only pay the smallest amount?",
+        "I do not recognise a purchase on my card statement; how long do I have to raise it?",
+        "Can I back out of a loan right after getting the money?",
+        "Where is my personal data kept, and can I ask for it to be erased?",
+        "What is the youngest and oldest age at which I can apply, considering maturity?",
+        "How much of my salary can go towards EMIs in total?",
+        "Which papers must a salaried person submit with the application?",
+        "If the branch does not solve my problem, who do I go to next and by when?",
+        "Can I complete verification from home and at what times is it offered?",
+        "After I close the loan, how long until I get my No Dues Certificate?"
+      ],
+      "answered_but_absent": [
+        "What is the annual fee of the credit card?",
+        "Can I convert my fixed-rate loan to a floating rate?"
+      ],
+      "answered_with_wrong_citation": []
+    }
+  },
+  "memory": {
+    "without memory": {
+      "second_question_hit@1": "6/12",
+      "hit@3": "8/12",
+      "answered_with_correct_citation": "7/12"
+    },
+    "with memory": {
+      "second_question_hit@1": "8/12",
+      "hit@3": "11/12",
+      "answered_with_correct_citation": "10/12"
+    }
+  }
+}

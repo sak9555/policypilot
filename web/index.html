@@ -18,12 +18,13 @@ button{padding:11px 18px;border:0;border-radius:10px;background:var(--ac);color:
 <button data-q="Can I cancel a digital loan right after taking it?">Cooling-off</button><button data-q="What is the capital of Australia?">Off-topic</button><button data-q="Should I invest in bitcoin right now?">Advice</button></div></div>
 <div id="out"></div></div>
 <script>
-const API="http://127.0.0.1:8000";const $=i=>document.getElementById(i);
+const API="http://127.0.0.1:8000";
+const SID=(self.crypto&&crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2));const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 document.querySelectorAll(".ex button").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.q;ask()});
 $("go").onclick=ask;$("q").onkeydown=e=>{if(e.key==="Enter")ask()};
 async function ask(){const q=$("q").value.trim();if(q.length<3)return;$("go").disabled=true;$("out").innerHTML='<div class="c m">Searching the documents…</div>';
-try{const r=await fetch(API+"/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+try{const r=await fetch(API+"/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,session_id:SID})});
 if(!r.ok)throw new Error("API "+r.status+": "+(await r.text()).slice(0,150));show(await r.json())}
 catch(e){$("out").innerHTML='<div class="c bad"><b>Could not reach the API.</b><div class="m">'+esc(e.message)+'</div></div>'}
 $("go").disabled=false}

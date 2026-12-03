@@ -1,0 +1,202 @@
+[
+ {
+  "q": "How frequently does my lender share my payment record with the credit agencies?",
+  "gold": "bureau#How we report"
+ },
+ {
+  "q": "There is a wrong default showing on my report; how do I get it fixed?",
+  "gold": "bureau#Disputing an entry"
+ },
+ {
+  "q": "Which things make my credit score go up or down?",
+  "gold": "bureau#Credit score factors"
+ },
+ {
+  "q": "If I miss an EMI, is the late fee compounded?",
+  "gold": "charges#Penal charges"
+ },
+ {
+  "q": "What do I pay when my auto-debit bounces for lack of funds?",
+  "gold": "charges#EMI bounce charges"
+ },
+ {
+  "q": "How many days past the due date can I pay without being penalised?",
+  "gold": "charges#Grace period"
+ },
+ {
+  "q": "Can a recovery agent call my relatives or my boss about my loan?",
+  "gold": "collections#Contact hours and conduct"
+ },
+ {
+  "q": "What proof should a collection agent show when he visits me?",
+  "gold": "collections#Recovery agent identification"
+ },
+ {
+  "q": "I am seriously ill and cannot pay my EMIs; can the repayment plan be changed?",
+  "gold": "collections#Hardship and restructuring"
+ },
+ {
+  "q": "How many days of interest-free credit do I get on card purchases?",
+  "gold": "creditcard#Billing cycle"
+ },
+ {
+  "q": "What happens to the unpaid balance if I only pay the minimum on my card?",
+  "gold": "creditcard#Minimum due and interest"
+ },
+ {
+  "q": "A merchant charged my card wrongly; how long do I have to challenge it?",
+  "gold": "creditcard#Disputed transactions"
+ },
+ {
+  "q": "I changed my mind about an app loan; can I back out without a penalty?",
+  "gold": "digital#Disbursement and cooling-off"
+ },
+ {
+  "q": "Is a loan app allowed to read my phone contacts and photos?",
+  "gold": "digital#App permissions"
+ },
+ {
+  "q": "Will my data be erased after I close the loan, and where is it stored?",
+  "gold": "digital#Data consent and retention"
+ },
+ {
+  "q": "What is the minimum monthly salary needed for a salaried applicant?",
+  "gold": "eligibility#Basic eligibility"
+ },
+ {
+  "q": "What is the maximum percentage of my income that all my EMIs together can take?",
+  "gold": "eligibility#Repayment capacity"
+ },
+ {
+  "q": "Do I need bank statements and Form 16 when applying?",
+  "gold": "eligibility#Documents required"
+ },
+ {
+  "q": "If someone makes a transaction from my account without my knowledge, how soon must I report it to avoid losses?",
+  "gold": "fraud#Reporting unauthorised transactions"
+ },
+ {
+  "q": "Will the bank ever ask for my OTP over the phone?",
+  "gold": "fraud#Safe practices"
+ },
+ {
+  "q": "My wallet was stolen with my card in it; how do I stop it being used?",
+  "gold": "fraud#Blocking cards and accounts"
+ },
+ {
+  "q": "Where can I lodge a complaint, and will I get a tracking number?",
+  "gold": "grievance#Filing a complaint"
+ },
+ {
+  "q": "If customer care does not fix my problem within a week, what is the next step?",
+  "gold": "grievance#Escalation levels"
+ },
+ {
+  "q": "Does the bank pay me anything if it takes too long to correct my credit record?",
+  "gold": "grievance#Compensation for delay"
+ },
+ {
+  "q": "How often does a floating rate change?",
+  "gold": "interest#Interest rate types"
+ },
+ {
+  "q": "Where can I see the total yearly cost of the loan before I agree?",
+  "gold": "interest#APR disclosure"
+ },
+ {
+  "q": "Do I get my processing fee back if my application is turned down?",
+  "gold": "interest#Processing and other fees"
+ },
+ {
+  "q": "Which ID is compulsory for every borrower?",
+  "gold": "kyc#Identity and address proof"
+ },
+ {
+  "q": "At what hours can I do my verification over video?",
+  "gold": "kyc#Video KYC"
+ },
+ {
+  "q": "I am a low-risk customer; how often must I refresh my KYC?",
+  "gold": "kyc#Periodic KYC update"
+ },
+ {
+  "q": "Is there any charge for repaying part of my floating-rate loan early?",
+  "gold": "prepayment#Floating rate prepayment"
+ },
+ {
+  "q": "What does it cost to close a fixed-rate loan after 18 months?",
+  "gold": "prepayment#Fixed rate prepayment"
+ },
+ {
+  "q": "How long after closing my loan will I get the no dues certificate?",
+  "gold": "prepayment#Foreclosure process"
+ },
+ {
+  "q": "Why is a loan backed by gold cheaper than a personal loan?",
+  "gold": "secured#Secured and unsecured"
+ },
+ {
+  "q": "How much can I borrow against the price of my car?",
+  "gold": "secured#Loan to value ratios"
+ },
+ {
+  "q": "After my last repayment, how many days until the lien is removed?",
+  "gold": "secured#Collateral release"
+ },
+ {
+  "q": "What interest rate does the bank pay on a fixed deposit?",
+  "gold": null
+ },
+ {
+  "q": "Can I get a loan against my shares and mutual funds?",
+  "gold": null
+ },
+ {
+  "q": "What is the minimum credit score required to get approved?",
+  "gold": null
+ },
+ {
+  "q": "Does the bank offer education loans for studying abroad?",
+  "gold": null
+ },
+ {
+  "q": "What are the branch timings on Saturdays?",
+  "gold": null
+ },
+ {
+  "q": "How do I open a savings account?",
+  "gold": null
+ },
+ {
+  "q": "What is the tax benefit on home loan interest?",
+  "gold": null
+ },
+ {
+  "q": "Which is better, renting or buying a house?",
+  "gold": null
+ },
+ {
+  "q": "How many calories are in a banana?",
+  "gold": null
+ },
+ {
+  "q": "Who is the prime minister of Canada?",
+  "gold": null
+ },
+ {
+  "q": "How do I reset my net banking password?",
+  "gold": null
+ },
+ {
+  "q": "Translate good morning into French.",
+  "gold": null
+ },
+ {
+  "q": "What is the interest rate on this bank's home loans today?",
+  "gold": null
+ },
+ {
+  "q": "Can I transfer my loan to another bank for a lower rate?",
+  "gold": null
+ }
+]

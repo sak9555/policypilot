@@ -1,0 +1,42 @@
+[
+ {
+  "turn1": "What is the penal charge on a late EMI?",
+  "turn2": "Is it compounded?",
+  "gold2": "charges#Penal charges"
+ },
+ {
+  "turn1": "How long do I have to dispute a card transaction?",
+  "turn2": "What does the bank do meanwhile?",
+  "gold2": "creditcard#Disputed transactions"
+ },
+ {
+  "turn1": "What is the interest-free period on the credit card?",
+  "turn2": "And what if I pay only the minimum?",
+  "gold2": "creditcard#Minimum due and interest"
+ },
+ {
+  "turn1": "Can I restructure my loan after job loss?",
+  "turn2": "How long does the bank take to decide?",
+  "gold2": "collections#Hardship and restructuring"
+ },
+ {
+  "turn1": "What is the foreclosure statement validity?",
+  "turn2": "When do I get the No Dues Certificate?",
+  "gold2": "prepayment#Foreclosure process"
+ },
+ {
+  "turn1": "What does the Key Fact Statement show?",
+  "turn2": "Does it include the processing fee?",
+  "gold2": "interest#APR disclosure"
+ },
+ {
+  "turn1": "Who handles my complaint at the first level?",
+  "turn2": "How many days do they have?",
+  "gold2": "grievance#Escalation levels"
+ },
+ {
+  "turn1": "Can I use my phone's camera for a lending app?",
+  "turn2": "Only when?",
+  "gold2": "digital#App permissions"
+ }
+]

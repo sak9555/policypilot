@@ -1,0 +1,62 @@
+[
+ {
+  "turn1": "How much is the fee when my auto-debit fails?",
+  "turn2": "Where will I see it?",
+  "gold2": "charges#EMI bounce charges"
+ },
+ {
+  "turn1": "Can I close my floating rate loan early?",
+  "turn2": "And what about a fixed rate one?",
+  "gold2": "prepayment#Fixed rate prepayment"
+ },
+ {
+  "turn1": "How do I block a lost card?",
+  "turn2": "How long until the new one arrives?",
+  "gold2": "fraud#Blocking cards and accounts"
+ },
+ {
+  "turn1": "What documents prove my identity?",
+  "turn2": "Does the name have to match on all of them?",
+  "gold2": "kyc#Identity and address proof"
+ },
+ {
+  "turn1": "Who can I complain to if the branch does not help?",
+  "turn2": "And how long does the second level take?",
+  "gold2": "grievance#Escalation levels"
+ },
+ {
+  "turn1": "How long does the video verification take?",
+  "turn2": "Is it available on Sundays?",
+  "gold2": "kyc#Video KYC"
+ },
+ {
+  "turn1": "What is the cooling-off period on a digital loan?",
+  "turn2": "Do I pay a penalty if I use it?",
+  "gold2": "digital#Disbursement and cooling-off"
+ },
+ {
+  "turn1": "What is the grace period after my due date?",
+  "turn2": "Will it be reported as overdue then?",
+  "gold2": "charges#Grace period"
+ },
+ {
+  "turn1": "What do I do if there is a wrong entry in my credit record?",
+  "turn2": "How long will they take to fix it?",
+  "gold2": "bureau#Disputing an entry"
+ },
+ {
+  "turn1": "What is the loan to value ratio for gold loans?",
+  "turn2": "And for a home loan?",
+  "gold2": "secured#Loan to value ratios"
+ },
+ {
+  "turn1": "When can recovery agents call me?",
+  "turn2": "Can they call my neighbours too?",
+  "gold2": "collections#Contact hours and conduct"
+ },
+ {
+  "turn1": "How is a medium-risk customer's KYC refreshed?",
+  "turn2": "What if I miss it?",
+  "gold2": "kyc#Periodic KYC update"
+ }
+]

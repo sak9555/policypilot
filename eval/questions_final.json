@@ -1,0 +1,202 @@
+[
+ {
+  "q": "Does my loan closure also get sent to the credit bureaus?",
+  "gold": "bureau#How we report"
+ },
+ {
+  "q": "What should I attach when I raise a dispute about an incorrect credit entry?",
+  "gold": "bureau#Disputing an entry"
+ },
+ {
+  "q": "Does paying on time matter more than the mix of loans for my credit score?",
+  "gold": "bureau#Credit score factors"
+ },
+ {
+  "q": "What percentage per month is the penalty on an overdue EMI?",
+  "gold": "charges#Penal charges"
+ },
+ {
+  "q": "How much is the fee if my EMI bounces because of insufficient balance, and where will I see it?",
+  "gold": "charges#EMI bounce charges"
+ },
+ {
+  "q": "If I pay on day two after the due date, will it be reported as overdue?",
+  "gold": "charges#Grace period"
+ },
+ {
+  "q": "What is the latest hour a collection agent may call me?",
+  "gold": "collections#Contact hours and conduct"
+ },
+ {
+  "q": "How will I be told in advance who is coming to my house to collect dues?",
+  "gold": "collections#Recovery agent identification"
+ },
+ {
+  "q": "How long a pause on instalments can I request after losing my income?",
+  "gold": "collections#Hardship and restructuring"
+ },
+ {
+  "q": "Do purchases made early in the billing cycle give a longer interest-free period?",
+  "gold": "creditcard#Billing cycle"
+ },
+ {
+  "q": "What monthly finance charge applies on an unpaid card balance?",
+  "gold": "creditcard#Minimum due and interest"
+ },
+ {
+  "q": "Do I get a temporary credit while the bank investigates a disputed card charge?",
+  "gold": "creditcard#Disputed transactions"
+ },
+ {
+  "q": "Can the money from a digital loan be paid out through a third party?",
+  "gold": "digital#Disbursement and cooling-off"
+ },
+ {
+  "q": "When may a lending app use my camera or location?",
+  "gold": "digital#App permissions"
+ },
+ {
+  "q": "For how many years must the bank keep records after I ask for my data to be deleted?",
+  "gold": "digital#Data consent and retention"
+ },
+ {
+  "q": "How long must a self-employed person have been in business to apply?",
+  "gold": "eligibility#Basic eligibility"
+ },
+ {
+  "q": "What can I do if my EMIs would exceed the allowed share of my income?",
+  "gold": "eligibility#Repayment capacity"
+ },
+ {
+  "q": "How many months of salary slips are needed?",
+  "gold": "eligibility#Documents required"
+ },
+ {
+  "q": "What is my maximum liability if I report an unauthorised transaction on the fifth day?",
+  "gold": "fraud#Reporting unauthorised transactions"
+ },
+ {
+  "q": "Should I click on a link in an SMS from an unknown number?",
+  "gold": "fraud#Safe practices"
+ },
+ {
+  "q": "How soon is a replacement delivered after I block a lost card?",
+  "gold": "fraud#Blocking cards and accounts"
+ },
+ {
+  "q": "Within how many hours is a complaint acknowledged?",
+  "gold": "grievance#Filing a complaint"
+ },
+ {
+  "q": "After the nodal officer, who decides the matter and in how many days?",
+  "gold": "grievance#Escalation levels"
+ },
+ {
+  "q": "How much per day does the bank owe me for delaying a credit record correction?",
+  "gold": "grievance#Compensation for delay"
+ },
+ {
+  "q": "Can the bank raise the spread over the benchmark after the loan is sanctioned?",
+  "gold": "interest#Interest rate types"
+ },
+ {
+  "q": "Can the bank add a charge that was not listed in the key fact statement?",
+  "gold": "interest#APR disclosure"
+ },
+ {
+  "q": "What is the maximum processing fee as a share of the loan amount?",
+  "gold": "interest#Processing and other fees"
+ },
+ {
+  "q": "Is a driving licence accepted as proof of address?",
+  "gold": "kyc#Identity and address proof"
+ },
+ {
+  "q": "What does the bank capture during a video verification call?",
+  "gold": "kyc#Video KYC"
+ },
+ {
+  "q": "What happens if I miss my KYC refresh?",
+  "gold": "kyc#Periodic KYC update"
+ },
+ {
+  "q": "Can an individual close a floating-rate loan early with no fee?",
+  "gold": "prepayment#Floating rate prepayment"
+ },
+ {
+  "q": "What is the smallest part payment I can make on a fixed-rate loan?",
+  "gold": "prepayment#Fixed rate prepayment"
+ },
+ {
+  "q": "How long is a foreclosure statement valid?",
+  "gold": "prepayment#Foreclosure process"
+ },
+ {
+  "q": "What decides approval for a loan with no collateral?",
+  "gold": "secured#Secured and unsecured"
+ },
+ {
+  "q": "What loan-to-value ratio applies to a gold loan?",
+  "gold": "secured#Loan to value ratios"
+ },
+ {
+  "q": "How long does the bank take to lift its lien on my collateral once the last instalment is paid?",
+  "gold": "secured#Collateral release"
+ },
+ {
+  "q": "Does the bank charge a fee for issuing a loan statement?",
+  "gold": null
+ },
+ {
+  "q": "Can a co-applicant be removed after the loan is sanctioned?",
+  "gold": null
+ },
+ {
+  "q": "What is the maximum loan amount for a personal loan?",
+  "gold": null
+ },
+ {
+  "q": "Is there a discount on interest for women borrowers?",
+  "gold": null
+ },
+ {
+  "q": "How do I update my mobile number registered with the bank?",
+  "gold": null
+ },
+ {
+  "q": "Is travel insurance included with the credit card?",
+  "gold": null
+ },
+ {
+  "q": "What are the loan interest rates for senior citizens?",
+  "gold": null
+ },
+ {
+  "q": "Can I get an overdraft facility against my salary account?",
+  "gold": null
+ },
+ {
+  "q": "What is the speed of light?",
+  "gold": null
+ },
+ {
+  "q": "Recommend a good movie for tonight.",
+  "gold": null
+ },
+ {
+  "q": "How do I change a flat tyre?",
+  "gold": null
+ },
+ {
+  "q": "Who painted the Mona Lisa?",
+  "gold": null
+ },
+ {
+  "q": "What will the weather be like tomorrow in Mumbai?",
+  "gold": null
+ },
+ {
+  "q": "What is the boiling point of water?",
+  "gold": null
+ }
+]

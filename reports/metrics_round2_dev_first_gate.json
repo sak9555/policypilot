@@ -1,0 +1,90 @@
+{
+  "questions": {
+    "answerable": 36,
+    "not_in_documents": 14
+  },
+  "retrieval": {
+    "bm25": {
+      "hit@1": 0.861,
+      "hit@3": 0.972,
+      "MRR": 0.92
+    },
+    "tfidf": {
+      "hit@1": 0.889,
+      "hit@3": 0.972,
+      "MRR": 0.934
+    },
+    "hybrid": {
+      "hit@1": 0.861,
+      "hit@3": 0.972,
+      "MRR": 0.92
+    }
+  },
+  "versions": {
+    "v1_single_threshold": {
+      "answerable_answered": "31/36",
+      "answerable_answered_95ci": [
+        0.71,
+        0.94
+      ],
+      "answered_with_correct_citation": "31/36",
+      "answered_with_correct_citation_95ci": [
+        0.71,
+        0.94
+      ],
+      "not_in_documents_refused": "9/14",
+      "not_in_documents_refused_95ci": [
+        0.39,
+        0.84
+      ],
+      "over_refused": [
+        "How frequently does my lender share my payment record with the credit agencies?",
+        "I am seriously ill and cannot pay my EMIs; can the repayment plan be changed?",
+        "I changed my mind about an app loan; can I back out without a penalty?",
+        "If someone makes a transaction from my account without my knowledge, how soon must I report it to avoid losses?",
+        "If customer care does not fix my problem within a week, what is the next step?"
+      ],
+      "wrongly_answered": [
+        "What interest rate does the bank pay on a fixed deposit?",
+        "Can I get a loan against my shares and mutual funds?",
+        "What is the minimum credit score required to get approved?",
+        "What is the interest rate on this bank's home loans today?",
+        "Can I transfer my loan to another bank for a lower rate?"
+      ],
+      "answered_but_wrong_citation": []
+    },
+    "v2_learned_gate": {
+      "answerable_answered": "33/36",
+      "answerable_answered_95ci": [
+        0.78,
+        0.97
+      ],
+      "answered_with_correct_citation": "32/36",
+      "answered_with_correct_citation_95ci": [
+        0.75,
+        0.96
+      ],
+      "not_in_documents_refused": "8/14",
+      "not_in_documents_refused_95ci": [
+        0.33,
+        0.79
+      ],
+      "over_refused": [
+        "I am seriously ill and cannot pay my EMIs; can the repayment plan be changed?",
+        "If someone makes a transaction from my account without my knowledge, how soon must I report it to avoid losses?",
+        "If customer care does not fix my problem within a week, what is the next step?"
+      ],
+      "wrongly_answered": [
+        "What interest rate does the bank pay on a fixed deposit?",
+        "Can I get a loan against my shares and mutual funds?",
+        "What is the minimum credit score required to get approved?",
+        "What is the tax benefit on home loan interest?",
+        "What is the interest rate on this bank's home loans today?",
+        "Can I transfer my loan to another bank for a lower rate?"
+      ],
+      "answered_but_wrong_citation": [
+        "How frequently does my lender share my payment record with the credit agencies?"
+      ]
+    }
+  }
+}

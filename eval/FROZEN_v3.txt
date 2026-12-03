@@ -1,0 +1,3 @@
+questions_v3.json + dialogues_v3.json were written on 2026-12-03 16:24 BEFORE any v3 code or training.
+sha256 of both files: 68d5f90ef64a9ce5741261ace23621ea7b1ca11c69d18c413e6301c9d871a691
+They are used for one final evaluation (python -m src.evaluate_v3). Do not edit them after seeing results.
